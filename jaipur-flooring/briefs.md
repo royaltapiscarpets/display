@@ -37,7 +37,7 @@ Every image must pass as a real photograph taken by a good interior photographer
 
 ### Typography (fonts, placement, size)
 The text must look like it was designed for this photo, not pasted on.
-1. **Less text, better text.** Most photo slides need no headline at all, only the small website line. Put words on the cover slide and the closing slide; the caption carries the rest.
+1. **Photo-only is often best.** Many posts and stories need no text at all; let the photo speak, and let the caption carry the words. Each brief says either "Text: none" or the exact text, font style, position and size. Even the small website line is optional when it would spoil a clean photo. When text is used, it usually goes only on the cover or closing slide.
 2. **Match the font to the image's mood:**
    - *Banquets, hotels, heritage, festive, warm evening:* a classic old-style serif (Garamond or Caslon style), regular weight, sentence case. Ivory or warm white on dark, deep brown-charcoal on light.
    - *Offices, carpet tiles, technical tips, daylight modern spaces:* a clean neo-grotesk sans (Helvetica or Neue Haas style). An optional tiny uppercase label above (wide letter-spacing, about +12%), then the line in sentence case. Charcoal or white.
