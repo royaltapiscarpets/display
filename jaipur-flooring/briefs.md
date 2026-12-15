@@ -13,8 +13,16 @@ Updated every Monday and checked every Thursday. Make only what's under "This we
 4. **Photorealistic only.** Every image should look like a real photo of a real place or material. No cartoons, illustrations, line drawings, 3D-render look, animated objects, emoji or clip-art.
 5. Look: calm, elegant, high-end Indian spaces. Natural light (or lamp and candle light at night), real textures, lots of space. No saturated colours or heavy filters. No close-up faces; hands, feet or distant people are fine.
 6. Text on images only where the brief gives it: an elegant serif headline, black, white or ivory. Put the small "JF" monogram (white letters in a black circle) bottom-left. Spell it "GREY".
-7. For a named carpet design (Desert, Moonwalk, Limestone, Feather, Shimmer, Rome), use the owner's swatch photo as the texture. Never invent a pattern and give it a brand name.
-8. When a brief points to a reference post, open it for mood, framing and slide structure only. Never copy its image, text, logo or product.
+7. For a named carpet design, use the owner's swatch photo if one has been uploaded to you. If not, don't stop: use the description below, and note "swatch to be checked by owner" in your report. Never invent a pattern and give it a brand name.
+   - Desert: ivory and taupe, with soft long streaks running one way, like wind-blown sand. Low, dense pile.
+   - Moonwalk, Limestone: calm, pale stone-like neutrals with a subtle tonal texture.
+   - Feather (Classic Grey, Sand Camel): a soft, plain carpet with a fine feathery texture, in grey or sand-camel.
+   - Shimmer (Camel, Sand, Silver): a plain carpet with a faint sheen, in camel, sand or silver.
+   - Rome (Grey, Camel): a plain, finely textured carpet in grey or camel.
+   - Unnamed carpet tiles: GREY or charcoal, fine loop texture, 50 × 50 cm tiles.
+8. Reference posts are on Instagram and may not open for you. Don't try to open them: use the written description next to each link. Use them for mood, framing and slide structure only. Never copy another brand's image, text, logo or product.
+9. **One image per slide, one at a time.** Make each carousel slide and each story as its own separate image at the exact size. Never put several slides in one image, and never make collages, grids or contact sheets. Finish one image, check it matches its slide description, then make the next.
+10. **Which briefs to make in which run:** on Monday, make the briefs dated Wednesday, Thursday and Friday. On Thursday, make the briefs dated Saturday, plus any brief whose "Changed" date is newer than when you last made it.
 
 ---
 
