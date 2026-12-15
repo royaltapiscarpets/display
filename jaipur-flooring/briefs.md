@@ -25,6 +25,9 @@ Updated every Monday and checked every Thursday. Make only what's under "This we
 10. **Which briefs to make in which run:** on Monday, make the briefs dated Wednesday, Thursday and Friday. On Thursday, make the briefs dated Saturday, plus any brief whose "Changed" date is newer than when you last made it.
 
 
+### Post format is flexible
+There is no fixed structure. Choose each post's format from the idea and from what's trending that week: a single strong image, a short carousel (2–4 slides), or a longer one (up to 10) when there's a real story to tell or something people will want to save. Never stretch an idea into a carousel just to fill slides, and mix formats across weeks.
+
 ### Make it look real (no "AI slop")
 Every image must pass as a real photograph taken by a good interior photographer. Before accepting an image, check:
 - **Real imperfection:** carpet pile with natural variation, slight footprints or vacuum lines, a soft crease at a rug corner, wood grain that doesn't repeat, a little dust in a light beam. Nothing plastic-smooth or airbrushed.
