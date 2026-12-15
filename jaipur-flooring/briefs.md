@@ -13,7 +13,7 @@ Updated every Monday and checked every Thursday. Make only what's under "This we
 4. **Photorealistic only.** Every image should look like a real photo of a real place or material. No cartoons, illustrations, line drawings, 3D-render look, animated objects, emoji or clip-art.
 5. Look: calm, elegant, high-end Indian spaces. Natural light (or lamp and candle light at night), real textures, lots of space. No saturated colours or heavy filters. No close-up faces; hands, feet or distant people are fine.
 6. Text on images only where the brief gives it: an elegant serif headline, black, white or ivory. Put the small "JF" monogram (white letters in a black circle) bottom-left. Spell it "GREY".
-7. For a named carpet design, use the owner's swatch photo if one has been uploaded to you. If not, don't stop: use the description below, and note "swatch to be checked by owner" in your report. Never invent a pattern and give it a brand name.
+7. Every brief names a real product. The full product guide is here: https://raw.githubusercontent.com/royaltapiscarpets/display/main/jaipur-flooring/products.md. For a named carpet design, use the owner's swatch photo if one has been uploaded to you. If not, don't stop: use the description below, and note "swatch to be checked by owner" in your report. Never invent a pattern and give it a brand name.
    - Desert: ivory and taupe, with soft long streaks running one way, like wind-blown sand. Low, dense pile.
    - Moonwalk, Limestone: calm, pale stone-like neutrals with a subtle tonal texture.
    - Feather (Classic Grey, Sand Camel): a soft, plain carpet with a fine feathery texture, in grey or sand-camel.
@@ -32,6 +32,7 @@ Offices and banquet halls lead this week, because the winter wedding season is a
 
 ### JF-1216-P1 · Carousel, 4 slides · Post Wed 16 Dec, 7:30 PM · Changed: 15 Dec (v2)
 **The office floor, done quietly well**
+Product: Hego Nexus carpet tiles, 4575 Carbon Grey, with a 4577 Mid Grey walkway band.
 
 Slides:
 1. A wide, daylit view of a modern Indian corporate office with a large window and city view. The floor is charcoal and GREY carpet tiles laid in a quarter-turn pattern, with a lighter GREY band of tiles marking the main walkway. Oak meeting table, matte black chairs, two people in the distance, out of focus. Serif headline: "Good offices start at the floor." (Structure and zoning idea: https://www.instagram.com/interface/p/Dguoy8EF5-c/)
@@ -43,11 +44,12 @@ Caption: A well-planned floor makes an office feel calm, focused and premium. Ca
 
 Hashtags: #JaipurFlooring #CarpetTiles #OfficeDesign #CorporateInteriors #WorkspaceDesign
 
-### JF-1216-P2 · Carousel, 4 slides · Post Sat 19 Dec, 7:30 PM · Changed: 15 Dec (v2)
+### JF-1216-P2 · Carousel, 4 slides · Post Sat 19 Dec, 7:30 PM · Changed: 15 Dec (v3)
 **The hall, before the guests arrive**
+Product: Hego Prince woven Wilton, 3517 Ivory Gold (ivory ground with a classic gold woven pattern).
 
 Slides:
-1. A grand, empty Indian banquet hall in the early evening, just before a wedding reception. Crystal chandeliers glowing, tall arched windows, round tables dressed in ivory and gold. The floor is a rich wall-to-wall patterned carpet in deep red, ivory and gold, filling the lower half of the frame, shot from a low angle so the pattern leads to the far end of the hall. Warm, quiet, magnificent. Small serif text at the top: "Before the first guest walks in."
+1. A grand, empty Indian banquet hall in the early evening, just before a wedding reception. Crystal chandeliers glowing, tall arched windows, round tables dressed in ivory and gold. The floor is Prince 3517 Ivory Gold wall-to-wall carpet, an ivory ground with a classic gold woven pattern, filling the lower half of the frame, shot from a low angle so the pattern leads to the far end of the hall. Warm, quiet, magnificent. Small serif text at the top: "Before the first guest walks in."
 2. The same hotel's foyer outside the hall: the carpet runs from the doorway past brass wall lights and a marble skirting, with tall doors half open onto the glowing hall. No text.
 3. A low close-up where the carpet meets the marble at the threshold, with a clean, tight edge and the pile texture lit by warm side light. Text: "Fitted wall to wall, edge to edge."
 4. Plain ivory slide. Serif text: "For banquet halls and hotels across Rajasthan." JF monogram.
@@ -58,16 +60,19 @@ Caption: Wedding season runs on beautiful venues, and the floor is the first thi
 
 Hashtags: #JaipurFlooring #BanquetHall #WeddingVenue #WallToWallCarpet #HospitalityDesign
 
-### JF-1216-S1 · Story · Thu 17 Dec · Changed: 15 Dec
+### JF-1216-S1 · Story · Thu 17 Dec · Changed: 15 Dec (v2)
 **Material board**
-A top-down flat-lay that fills the screen: Desert carpet swatch, an oak plank, a GREY carpet tile and a slice of Kota stone, arranged neatly on linen with soft window light. One line of text in the middle: "Which would you choose for a living room?"
+Products: Iconic 1402 Desert carpet, Express 7203 Natural Oak laminate, Nexus 4577 Mid Grey carpet tile.
+A top-down flat-lay that fills the screen: a Desert carpet swatch (ivory and taupe with soft long streaks), a natural oak plank, a mid-GREY carpet tile and a slice of Kota stone, arranged neatly on linen with soft window light. One line of text in the middle: "Which would you choose for a living room?"
 
 ### JF-1216-S2 · Story · Fri 18 Dec · Changed: 15 Dec (v2)
 **Cut to your size**
-A long hallway in a high-end Jaipur home in soft morning light, with ivory lime-plaster walls, a brass lamp on a console and a doorway at the far end. Down the middle runs a plain sand-coloured runner with neatly bound edges, cut exactly to the hallway's length. Shoot from low at one end so the runner leads the eye. Text: "Runners and rugs, cut and bound to your size."
+Product: runner cut and bound from Radiance 1275 Cream.
+A long hallway in a high-end Jaipur home in soft morning light, with ivory lime-plaster walls, a brass lamp on a console and a doorway at the far end. Down the middle runs a plain cream runner (Radiance 1275 Cream) with neatly bound edges, cut exactly to the hallway's length. Shoot from low at one end so the runner leads the eye. Text: "Runners and rugs, cut and bound to your size."
 
 ### JF-1216-S3 · Story · Sat 19 Dec · Changed: 15 Dec
 **Christmas week, coming**
+Products: Express 7203 Natural Oak floor, rug in Shimmer 751 Sand.
 A dark, warm photo: a single pillar candle on an oak floor beside the edge of a soft rug. The candle is the only light. Text: "Warmth, underfoot. Next week."
 
 ---
