@@ -24,6 +24,23 @@ Updated every Monday and checked every Thursday. Make only what's under "This we
 9. **One image per slide, one at a time.** Make each carousel slide and each story as its own separate image at the exact size. Never put several slides in one image, and never make collages, grids or contact sheets. Finish one image, check it matches its slide description, then make the next.
 10. **Which briefs to make in which run:** on Monday, make the briefs dated Wednesday, Thursday and Friday. On Thursday, make the briefs dated Saturday, plus any brief whose "Changed" date is newer than when you last made it.
 
+
+### Make it look real (no "AI slop")
+Every image must pass as a real photograph taken by a good interior photographer. Before accepting an image, check:
+- **Real imperfection:** carpet pile with natural variation, slight footprints or vacuum lines, a soft crease at a rug corner, wood grain that doesn't repeat, a little dust in a light beam. Nothing plastic-smooth or airbrushed.
+- **Lived-in details, not empty sets:** add 2–3 believable things that tell a story. Offices: a laptop left open, a jacket on a chair, a coffee cup, cables tidied under a desk. Homes: a book face-down, a throw half-folded, a brass tray with keys. Banquets: staff placing a centrepiece in the far background, chairs with slipcovers slightly uneven.
+- **Depth:** a clear foreground, midground and background. Shoot through a doorway, past a chair back or over a table edge.
+- **Correct scale and physics:** carpet tiles 50 × 50 cm relative to chairs, rugs sized to the furniture, shadows matching the light source, chandeliers hanging from a ceiling that makes sense.
+- **Natural light and camera:** daylight or warm lamps with real falloff and shadows, about a 35 mm lens at eye level or a low floor-level angle, natural white balance, a slight film grain. No glowing haze, no HDR, no over-saturation, no lens flares.
+- **Avoid these AI tells:** perfect mirror symmetry everywhere, identical repeated objects, melted or garbled text, extra fingers, fake logos or signage, too many plants, everything brand new and spotless, dreamy soft glow.
+- If an image fails any check, regenerate it with the problem named, e.g. "less symmetrical, add a jacket on the chair, more natural shadows".
+
+### Fonts (choose per post; never more than 2 in one image)
+- **Luxury homes, banquets, hotels, festivals:** an elegant high-contrast serif (like Cormorant Garamond or Playfair Display), in sentence case, light-to-regular weight.
+- **Offices, carpet tiles, technical tips:** a clean modern sans (like Manrope, Inter or Helvetica), regular weight, with optional small uppercase labels in wide letter-spacing.
+- **Mixing:** a serif headline with a small sans line underneath is fine. Never script or handwriting fonts, bubbly fonts, neon, outlines, drop shadows or gradients on text.
+- **Keep one font system across all slides of a carousel.** Text is small and refined, with generous margins, never covering the product. Headlines at most 8 words.
+- Colour: charcoal on light areas, white or ivory on dark areas. The JF monogram (white serif letters in a black circle) sits small, bottom-left.
 ---
 
 ## This week
