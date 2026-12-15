@@ -35,12 +35,19 @@ Every image must pass as a real photograph taken by a good interior photographer
 - **Avoid these AI tells:** perfect mirror symmetry everywhere, identical repeated objects, melted or garbled text, extra fingers, fake logos or signage, too many plants, everything brand new and spotless, dreamy soft glow.
 - If an image fails any check, regenerate it with the problem named, e.g. "less symmetrical, add a jacket on the chair, more natural shadows".
 
-### Fonts (choose per post; never more than 2 in one image)
-- **Luxury homes, banquets, hotels, festivals:** an elegant high-contrast serif (like Cormorant Garamond or Playfair Display), in sentence case, light-to-regular weight.
-- **Offices, carpet tiles, technical tips:** a clean modern sans (like Manrope, Inter or Helvetica), regular weight, with optional small uppercase labels in wide letter-spacing.
-- **Mixing:** a serif headline with a small sans line underneath is fine. Never script or handwriting fonts, bubbly fonts, neon, outlines, drop shadows or gradients on text.
-- **Keep one font system across all slides of a carousel.** Text is small and refined, with generous margins, never covering the product. Headlines at most 8 words.
-- Colour: charcoal on light areas, white or ivory on dark areas. Default sign-off is small "www.jaipurflooring.com" at the bottom; the JF logo (overlapping serif J and F) only in special cases. Logo file: https://raw.githubusercontent.com/royaltapiscarpets/display/main/jaipur-flooring/brand/jf-logo.png
+### Typography (fonts, placement, size)
+The text must look like it was designed for this photo, not pasted on.
+1. **Less text, better text.** Most photo slides need no headline at all, only the small website line. Put words on the cover slide and the closing slide; the caption carries the rest.
+2. **Match the font to the image's mood:**
+   - *Banquets, hotels, heritage, festive, warm evening:* a classic old-style serif (Garamond or Caslon style), regular weight, sentence case. Ivory or warm white on dark, deep brown-charcoal on light.
+   - *Offices, carpet tiles, technical tips, daylight modern spaces:* a clean neo-grotesk sans (Helvetica or Neue Haas style). An optional tiny uppercase label above (wide letter-spacing, about +12%), then the line in sentence case. Charcoal or white.
+   - *Calm homes, textures, close-ups, minimal flat-lays:* a light, thin serif or light sans, small, with lots of air around it.
+   - Never use script, handwriting, bubbly, condensed display, outlined, drop-shadowed, glowing or gradient text. Never more than 2 fonts in one image.
+3. **Placement:** put text in a quiet area of the photo (sky, plain wall, empty floor, soft blur), never over the product, a busy pattern or a face. Left-align to a margin of about 6% of the width (top-left or bottom-left) for posts. Centred text only on plain closing slides. On stories, use the upper-middle third and keep the top 250 px and bottom 300 px clear.
+4. **Size:** the headline is about 4–5% of the image height (about 55–65 px on a 1350 px post), at most 2 lines and 8 words. Labels and the sign-off are about 2% (about 22–26 px). Generous line spacing, no all-caps headlines.
+5. **Colour:** take the text colour from the photo itself (its ivory, sand or charcoal) so it blends in. Use contrast only from tone, never from shadows or boxes. If there's no quiet area, leave the photo clean and put the words on a separate plain slide.
+6. **One system per carousel:** same font, size, colour and margin on every slide.
+7. **Check after generating:** zoom into the text. If letters are warped, misspelt, badly spaced or look generic or "AI-made", regenerate the image without text, or with the corrected text, before accepting it.
 ---
 
 ## This week
