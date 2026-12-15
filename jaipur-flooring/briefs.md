@@ -12,7 +12,7 @@ Updated every Monday and checked every Thursday. Make only what's under "This we
 3. Sizes: feed posts 1080 × 1350 (4:5). Stories 1080 × 1920 (9:16). In stories, keep the top 250 px and bottom 300 px clear.
 4. **Photorealistic only.** Every image should look like a real photo of a real place or material. No cartoons, illustrations, line drawings, 3D-render look, animated objects, emoji or clip-art.
 5. Look: calm, elegant, high-end Indian spaces. Natural light (or lamp and candle light at night), real textures, lots of space. No saturated colours or heavy filters. No close-up faces; hands, feet or distant people are fine.
-6. Text on images only where the brief gives it: an elegant serif headline, black, white or ivory. Put the small "JF" monogram (white letters in a black circle) bottom-left. Spell it "GREY".
+6. Text on images only where the brief gives it: an elegant serif headline, black, white or ivory. **Sign-off:** on most images put "www.jaipurflooring.com" in small, light, understated text at the bottom (centred or bottom-left, about 2–3% of the image height, never bold or highlighted). Use the JF logo only in special cases (closing slides, festive greetings, brand posts): the logo is a black high-contrast serif "J" and "F" overlapping (white version on dark backgrounds), shown small. Spell it "GREY".
 7. Every brief names a real product. The full product guide is here: https://raw.githubusercontent.com/royaltapiscarpets/display/main/jaipur-flooring/products.md. For a named carpet design, use the owner's swatch photo if one has been uploaded to you. If not, don't stop: use the description below, and note "swatch to be checked by owner" in your report. Never invent a pattern and give it a brand name.
    - Desert: ivory and taupe, with soft long streaks running one way, like wind-blown sand. Low, dense pile.
    - Moonwalk, Limestone: calm, pale stone-like neutrals with a subtle tonal texture.
@@ -40,7 +40,7 @@ Every image must pass as a real photograph taken by a good interior photographer
 - **Offices, carpet tiles, technical tips:** a clean modern sans (like Manrope, Inter or Helvetica), regular weight, with optional small uppercase labels in wide letter-spacing.
 - **Mixing:** a serif headline with a small sans line underneath is fine. Never script or handwriting fonts, bubbly fonts, neon, outlines, drop shadows or gradients on text.
 - **Keep one font system across all slides of a carousel.** Text is small and refined, with generous margins, never covering the product. Headlines at most 8 words.
-- Colour: charcoal on light areas, white or ivory on dark areas. The JF monogram (white serif letters in a black circle) sits small, bottom-left.
+- Colour: charcoal on light areas, white or ivory on dark areas. Default sign-off is small "www.jaipurflooring.com" at the bottom; the JF logo (overlapping serif J and F) only in special cases. Logo file: https://raw.githubusercontent.com/royaltapiscarpets/display/main/jaipur-flooring/brand/jf-logo.png
 ---
 
 ## This week
