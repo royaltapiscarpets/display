@@ -78,3 +78,11 @@ Best rug and runner sources: Iconic (Desert, Limestone, Moonwalk), Shimmer, Feat
 | Plank wood | Express 7203 Natural Oak | Vintage Harvest Oak |
 | Custom rug or runner | Radiance 1275 Cream, Iconic Desert | Shimmer Sand, Rome 451 Camel |
 | Terrace or lawn | Miracle Turf 40 mm | 50 mm (luxury) |
+
+## 6. Rugs and carpets from royaltapis.in (owner's rule, 18 Dec 2026)
+For any post or story featuring a **rug or carpet design**, use real designs from the owner's catalogue **https://royaltapis.in** (Curated Rugs tab). Load the page in the built-in browser, scroll to the bottom so every image loads, then take the photo you need from the page with a canvas (the images are on the same site, so canvas.toDataURL works) and pass it to ChatGPT the same way as a Hego swatch (window.name). Ask ChatGPT to copy the rug's exact colours and pattern. Never show the code or supplier names in images; the Royal Tapis name (e.g. "Copper Mist") may appear in captions only if it helps.
+- **Modern / abstract:** Indigo Clouds, Copper Mist, Weathered Rust, Copper Storm, Graphite Weave, Sandstone Haze, Silver Haze, Sage Stone, Rose Ash, Glacier Wash, Golden Lattice, Moonlit Frost, Moonlit Ruins, Pastel Mosaic, Stone Relic, Ice Vein, Golden Grid, Amber Drift, Denim Chevron, Gold Labyrinth, Golden Echo, Sand Collage, Dove Canvas, Rustic Brushwork, Golden Timber, Golden Shards, Lilac Canvas, Golden Canvas, Blue Patina Drift, Sky Mirage, Green Chevron, Silver Cascade, Coastal Mist.
+- **Traditional / classic:** Ruby Floral, Ivory Medallion, Ivory Paisley, Midnight Ember, Red Chevron, Beige Filigree, Beige Rust Paisley, Rust Filigree, Aqua Tapestry.
+- Custom shapes (round, oval, pebble, arch, runner) are fine for rugs, since Jaipur Flooring cuts and binds to any shape; say "any shape, any size" in the caption when shapes vary.
+- The list changes as stock sells: always check the live site, and pick from what's shown there.
+- Wall-to-wall carpet and carpet tiles still come from hego.co.in (sections 1–5).
