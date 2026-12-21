@@ -1,13 +1,13 @@
 # Jaipur Flooring: this week on Instagram
 
-Week: 16–20 Dec 2026 · Last updated: Tue 15 Dec 2026
+Week: 23–26 Dec 2026 · Last updated: Mon 21 Dec 2026
 Updated every Monday and checked every Thursday. Make only what's under "This week".
 
 ---
 
 ## Rules for the image AI
 
-1. Make only the briefs under **This week**. Each has an ID (e.g. JF-1216-P1). If you've already made an ID and its "Changed" date hasn't moved, don't make it again.
+1. Make only the briefs under **This week**. Each has an ID (e.g. JF-1223-P1). If you've already made an ID and its "Changed" date hasn't moved, don't make it again.
 2. Skip any brief marked **needs owner photos**. The owner supplies those.
 3. Sizes: feed posts 1080 × 1350 (4:5). Stories 1080 × 1920 (9:16). In stories, keep the top 250 px and bottom 300 px clear.
 4. **Photorealistic only.** Every image should look like a real photo of a real place or material. No cartoons, illustrations, line drawings, 3D-render look, animated objects, emoji or clip-art.
@@ -32,6 +32,7 @@ There is no fixed structure. Choose each post's format from the idea and from wh
 Every image must pass as a real photograph taken by a good interior photographer. Before accepting an image, check:
 - **Real imperfection:** carpet pile with natural variation, slight footprints or vacuum lines, a soft crease at a rug corner, wood grain that doesn't repeat, a little dust in a light beam. Nothing plastic-smooth or airbrushed.
 - **Feed posts show a fully lived-in, styled space (owner's rule, 18 Dec):** the floor is the hero, but the room must look really used and decorated, like an interiors-magazine photo, never an empty showroom. Fill each post with 8–12 believable decor and life details layered in foreground, middle and background, keeping a good part of the floor visible. Homes: sofa with cushions and a throw, coffee table with books, vase and tray, side lamp, artwork, a plant, a sideboard with objects, curtains, slippers or a bag by the sofa. Home theatres: recliners with throws, side table with a bowl and glasses, framed posters with no real titles, sconces, acoustic panels. Offices: desks with screens, papers, mugs, notebooks, chairs pulled out, shelving with binders and books, pin-up boards, planters, pendant lights, a coat stand. Banquets and hotels: dressed tables with centrepieces, cutlery, glassware and menus, chandeliers, drapes, a stage or backdrop, a lounge corner. Wooden floors and rugs: a fully furnished room around them. Believable, one style, never cluttered or messy, no brand logos or readable text on objects. **Stories stay calm and simple: 2–3 details.**
+- **Rug and carpet designs come from royaltapis.in (owner's rule, 18 Dec):** for any post or story featuring a rug or carpet design, use real designs from the Curated Rugs on https://royaltapis.in (product guide, section 6); rugs can be cut and bound to any shape. Wall-to-wall carpet and carpet tiles still come from hego.co.in.
 - **No people (owner's rule, 18 Dec):** posts and stories show the space without people; the objects show it's used. Only rarely, when a person truly adds to the story, show one figure walking quickly through the frame, blurred by motion (slow-shutter look), no face or details visible. Never posed, smiling or sharp people.
 - **Depth:** a clear foreground, midground and background. Shoot through a doorway, past a chair back or over a table edge.
 - **Correct scale and physics:** carpet tiles 50 × 50 cm relative to chairs, rugs sized to the furniture, shadows matching the light source, chandeliers hanging from a ceiling that makes sense.
@@ -52,114 +53,88 @@ The text must look like it was designed for this photo, not pasted on.
 5. **Colour:** take the text colour from the photo itself (its ivory, sand or charcoal) so it blends in. Use contrast only from tone, never from shadows or boxes. If there's no quiet area, leave the photo clean and put the words on a separate plain slide.
 6. **One system per carousel:** same font, size, colour and margin on every slide.
 7. **Check after generating:** zoom into the text. If letters are warped, misspelt, badly spaced or look generic or "AI-made", regenerate the image without text, or with the corrected text, before accepting it.
+
 ---
 
 ## This week
 
-Offices and banquet halls lead this week, because the winter wedding season is at its peak. One story is for custom rugs, and one teases Christmas next week.
+Planned on Mon 21 Dec. This week is built entirely from the owner's four DMs (18–20 Dec): a "site to finished floor" carousel seen through a tablet (banquet, home theatre, office, terrace), a "scroll to reveal" office carousel seen from above, two emotional "ये …" stories for Christmas Eve and Christmas Day, and a chalk-sketch site story with a male designer. Where a DM asks for something the standing rules don't allow (hands holding a tablet, a sketched figure, handwritten notes), the brief follows the DM and says so. All feed posts: lived-in rooms, no real people.
 
-### JF-1216-P1 · Carousel, 4 slides · Post Wed 16 Dec, 7:30 PM · Changed: 15 Dec (v2)
-**The office floor, done quietly well**
-Product: Hego Nexus carpet tiles, 4575 Carbon Grey, with a 4577 Mid Grey walkway band.
+### JF-1223-P1 · Carousel, 4 slides · Post Wed 23 Dec, 7:30 PM · Changed: 21 Dec
+**Imagine the floor first**
 
-Slides:
-1. A wide, daylit view of a modern Indian corporate office with a large window and city view. The floor is charcoal and GREY carpet tiles laid in a quarter-turn pattern, with a lighter GREY band of tiles marking the main walkway. Oak meeting table, matte black chairs, two people in the distance, out of focus. Serif headline: "Good offices start at the floor." (Structure and zoning idea: https://www.instagram.com/interface/p/Dguoy8EF5-c/)
-2. A top-down flat-lay on white stone: a GREY carpet tile, an oak plank, a slice of marble, a brass pull and a pencil sketch of a floor plan. Text: "Tiles, wood, stone, planned together."
-3. A very low close-up along a carpet-tile seam in raking side light, so the texture shows and the join is almost invisible. Text: "One stained tile? Replace just that one."
-4. Plain white slide. Serif text: "Carpet tiles for offices across Rajasthan and beyond. Talk to us." JF monogram.
+From your DM of Fri 18 Dec, 9:00 PM: "In the background, an area still under construction with a cemented floor, then we applied flooring and it looks amazing … also for a home theatre, or a terrace with artificial grass. Use a different tablet so it doesn't look like a copy." (intraa_design_studio, "before it's built, it's imagined".)
 
-Caption: A well-planned floor makes an office feel calm, focused and premium. Carpet tiles cut noise, are easy to maintain, and let you replace a single tile instead of a whole floor. Planning a fit-out? Let's talk.
+Product: Hego Prince 3517 Ivory Gold (banquet), Sensation 926 French Wine (home theatre), Nexus 4575 Carbon Grey with a 4577 Mid Grey walkway (office), Miracle Turf 40 mm (terrace).
 
-Hashtags: #JaipurFlooring #CarpetTiles #OfficeDesign #CorporateInteriors #WorkspaceDesign
+**Idea:** Four bare sites, each seen over a pair of hands holding a tablet whose screen shows the same room finished, from the same angle, with our floor. Our tablet is different from the reference: a slim tablet in a worn tan leather folio case, held in landscape, with a man's hands (shirt cuff and a steel watch, no face). Hands are the only human element, because the DM asks for it. The room on the screen is fully lived-in (8–12 details). The site itself is real and gritty: bare grey cement screed floor, dust, a ladder, cement bags, loose wires, window openings, raking daylight. No people in the room.
 
-### JF-1216-P2 · Carousel, 4 slides · Post Sat 19 Dec, 7:30 PM · Changed: 15 Dec (v3)
-**The hall, before the guests arrive**
-Product: Hego Prince woven Wilton, 3517 Ivory Gold (ivory ground with a classic gold woven pattern).
+1. **Banquet hall.** Site: a large double-height hall shell, bare cement floor, scaffolding, cement bags, hanging wires, daylight from tall openings. Screen: the same hall finished and dressed for a wedding reception: Prince 3517 Ivory Gold wall-to-wall carpet, round tables with ivory cloths, centrepieces, glassware and cutlery, crystal chandeliers, drapes, a floral stage at the back, a lounge sofa corner; plenty of carpet visible.
+   Text: "Imagine the floor first." light clean sans, sentence case, white, about 4.5% of the height, top-left at a 6% margin, over the bare wall. Nothing else.
+2. **Home theatre.** Site: a windowless basement room, bare cement floor, stepped concrete risers, conduit pipes, a work lamp. Screen: the same room finished: Sensation 926 French Wine carpet across the floor and up the steps, two rows of fabric recliners with a throw, a side table with a bowl of popcorn and two glasses, wall sconces, acoustic fabric panels, two framed posters with no readable titles, warm step lights, a paused film glow.
+   Text: none.
+3. **Office.** Site: an open-plan office floor plate, bare cement, columns, cable trays above, a stack of boxed tiles. Screen: the same floor finished: Nexus 4575 Carbon Grey carpet tiles with a 4577 Mid Grey walkway band, oak desks with screens, papers, mugs and notebooks, task chairs pulled out, a shelf with binders, planters, pendant lights, a coat stand.
+   Text: none.
+4. **Terrace.** Site: a Jaipur rooftop terrace, bare cement, parapet with plaster patches, a bucket and a coil of hose, evening sky. Screen: the same terrace finished with Miracle Turf 40 mm: cane lounge chairs with cushions, a low table with chai glasses and a book, string lights, planters, a jute rug edge, a daybed with a throw; lots of turf visible.
+   Text: small "www.jaipurflooring.com", light sans, white, about 2% of the height, bottom-left.
 
-Slides:
-1. A grand, empty Indian banquet hall in the early evening, just before a wedding reception. Crystal chandeliers glowing, tall arched windows, round tables dressed in ivory and gold. The floor is Prince 3517 Ivory Gold wall-to-wall carpet, an ivory ground with a classic gold woven pattern, filling the lower half of the frame, shot from a low angle so the pattern leads to the far end of the hall. Warm, quiet, magnificent. Small serif text at the top: "Before the first guest walks in."
-2. The same hotel's foyer outside the hall: the carpet runs from the doorway past brass wall lights and a marble skirting, with tall doors half open onto the glowing hall. No text.
-3. A low close-up where the carpet meets the marble at the threshold, with a clean, tight edge and the pile texture lit by warm side light. Text: "Fitted wall to wall, edge to edge."
-4. Plain ivory slide. Serif text: "For banquet halls and hotels across Rajasthan." JF monogram.
+**Caption:** Every floor starts as a picture in someone's mind. Bare cement today; tomorrow a banquet hall in Prince Ivory Gold, a home theatre in Sensation French Wine, an office in Nexus carpet tiles, a rooftop in Miracle Turf. Swipe to see what your site could become, then tell us what you're building.
 
-Structure (wide hall, then foyer, then detail): see the Ulster Carpets hotel reference below.
+**Hashtags:** #JaipurFlooring #WallToWallCarpet #CarpetTiles #JaipurArchitect #BeforeAndAfter
 
-Caption: Wedding season runs on beautiful venues, and the floor is the first thing every guest walks on. We supply and lay wall-to-wall carpets for banquet halls and hotels, cut to fit every hall and finished cleanly at every doorway. Venue owners, let's plan your floor before the next wedding dates.
+### JF-1223-P2 · Carousel, 4 slides · Post Sat 26 Dec, 7:30 PM · Changed: 21 Dec
+**Scroll to reveal: an office, from above**
 
-Hashtags: #JaipurFlooring #BanquetHall #WeddingVenue #WallToWallCarpet #HospitalityDesign
+From your DM of Sat 19 Dec, 2:55 AM: "Something like this, scroll to reveal, where we can have a top view of a construction site and then with floorings and rugs, maybe of an office area." (vikasbuildersofficial, "Scroll to reveal".)
 
-### JF-1216-S1 · Story · Thu 17 Dec · Changed: 15 Dec (v2)
-**Material board**
-Products: Iconic 1402 Desert carpet, Express 7203 Natural Oak laminate, Nexus 4577 Mid Grey carpet tile.
-A top-down flat-lay that fills the screen: a Desert carpet swatch (ivory and taupe with soft long streaks), a natural oak plank, a mid-GREY carpet tile and a slice of Kota stone, arranged neatly on linen with soft window light. One line of text in the middle: "Which would you choose for a living room?"
+Product: Hego Nexus 4575 Carbon Grey carpet tiles with a 4577 Mid Grey walkway; Atlas 4570 Camel tiles in the breakout corner; one bound rug in a real royaltapis.in design (Graphite Weave) under the lounge sofas.
 
-### JF-1216-S2 · Story · Fri 18 Dec · Changed: 15 Dec (v2)
-**Cut to your size**
-Product: runner cut and bound from Radiance 1275 Cream.
-A long hallway in a high-end Jaipur home in soft morning light, with ivory lime-plaster walls, a brass lamp on a console and a doorway at the far end. Down the middle runs a plain cream runner (Radiance 1275 Cream) with neatly bound edges, cut exactly to the hallway's length. Shoot from low at one end so the runner leads the eye. Text: "Runners and rugs, cut and bound to your size."
+**Idea:** One fixed top-down (bird's-eye, straight down) view of an open-plan office corner, about 8 × 10 m. Two photos from ChatGPT with the exact same camera: (a) the finished office, fully lived-in: rows of oak desks with screens, keyboards, papers, mugs and notebooks, task chairs pulled out at different angles, a round meeting table with chairs and a laptop, a lounge corner with two sofas, cushions and a coffee table on the Graphite Weave rug, planters, a shelf unit, a coat stand, a bag by a desk; (b) the same space as a bare site: grey cement screed, chalk lines, cement bags, a ladder, coiled cable, a box of tiles, dust. No people. Claude builds the four slides: the finished floor wipes in from the top, a little more on each slide (0%, about 35%, about 70%, 100%), with a thin soft edge where site turns into finished floor, like the reference.
 
-### JF-1216-S3 · Story · Sat 19 Dec · Changed: 15 Dec
-**Christmas week, coming**
-Products: Express 7203 Natural Oak floor, rug in Shimmer 751 Sand.
-A dark, warm photo: a single pillar candle on an oak floor beside the edge of a soft rug. The candle is the only light. Text: "Warmth, underfoot. Next week."
+1. All bare site. Text: "Scroll to reveal →" light clean sans, sentence case, white, about 3.5% of the height, left-aligned at mid-height over plain cement.
+2. The top third is finished. Text: none.
+3. Two thirds finished. Text: none.
+4. Fully finished office. Text: small "www.jaipurflooring.com", light sans, white, about 2% of the height, bottom-left.
 
----
+**Caption:** Scroll to reveal. From a bare slab to an office ready for Monday: Nexus carpet tiles in Carbon Grey with a Mid Grey walkway, warm Camel tiles in the breakout corner, and a bound rug to soften the lounge. Laid tile by tile, and any single tile can be lifted and replaced. Planning a fit-out for the new year? Talk to us.
 
-## Trends right now, and how to apply them
+**Hashtags:** #JaipurFlooring #CarpetTiles #OfficeDesign #ScrollToReveal #JaipurInteriors
 
-- **Candle and lamp light at night.** Jaipur Rugs, Havwoods and AD India are doing warm, dark festive shots with no graphics. Image AI: for festive or evening briefs, light the scene only with candles, diyas or lamps. Keep it dark, warm and real.
-- **Material boards.** Shaw Contract and Ulster Carpets post top-down flat-lays of carpet, tiles, wood and stone together. Image AI: top-down, natural light, 4–6 real materials, neat spacing, no clutter.
-- **Grand hospitality interiors.** Ulster Carpets shows hotel lobbies and staircases where the carpet pattern leads the eye. Image AI: low camera angle, the pattern running into the distance, chandeliers or arches, warm light.
-- **Real people, real process.** Square Foot India posts its team, clients choosing samples, and installers; Interface shows hands building with tiles. Image AI: show hands and work, never posed faces. When real people matter, the brief says "needs owner photos".
-- **Festive greetings made from the product.** Interface built a holiday star from tile offcuts; Mohawk set wool yarn on a tile for "cozy season". Image AI: for festivals, build the symbol from real materials (tile offcuts, carpet, wood) and photograph it. No illustrations.
-- **Project case studies with the venue's name.** Square Foot ("SquareFoot at Taj Hampi") and Ulster (with The Hoxton) lead with the venue's name, then rooms, then the floor up close. Image AI: only with the owner's real photos; slide 1 has a white serif title "Jaipur Flooring at [venue]".
-- **Texture is the new pattern.** 2027 floor forecasts call out cut-and-loop and bouclé carpets in warm neutrals (oat, sand, honey, caramel). Image AI: light carpet with low, raking side light so the pile texture shows. Warm neutral palette; no flat, shiny or plastic-looking surfaces.
-- **Design-show season.** Cocoon Fine Rugs and Obeetee posted booths from AD Design Show Hyderabad (11–13 Dec); AD India is sharing its AD100 list. Image AI: nothing to make.
+### JF-1223-S1 · Story · Thu 24 Dec · Changed: 21 Dec
+**ये movie nights**
 
----
+From your DM of Sun 20 Dec, 2:40 PM: "This is a really cool idea, we can make something like this, related to flooring products but making it emotional." (space_style_by_heena, "ये KITCHEN · ये LIVING AREA".)
 
-## Reference posts (mood, framing and structure only; never copy)
+Product: Hego Sensation 929 Noble Indigo, wall to wall in a home theatre.
 
-**Wall-to-wall carpet: hotels and banquets**
-- Ulster Carpets, hotel collaboration carousel: https://www.instagram.com/ulstercarpets/p/Dg0DmXODaeu/ (boutique-hotel lounge with custom carpet, then a guest room; hotel and designer tagged). Borrow: a two-slide "lobby, then room" story; tag the venue and architect.
-- Ulster Carpets, collection story carousel: https://www.instagram.com/ulstercarpets/p/DgNebzTDV4S/ (carpet pattern strips alternating with close-ups of teacups and hands, around a tea-ceremony theme). Borrow: give a design a mood story with objects that share its colours.
-- Ulster Carpets, craft: https://www.instagram.com/ulstercarpets/p/De1qLGfNFWS/ (design desk with yarn, ruler, loom parts and drawings, from above). Borrow: a "where the carpet begins" flat-lay.
+A quiet home theatre in a Jaipur home on Christmas Eve, lights low. Deep indigo velvety carpet (Sensation 929 Noble Indigo) across the floor, its pile catching a warm step light. Calm and simple: one fabric recliner with a knitted throw, a small side table with a bowl of popcorn. The dark wall above is plain. No people.
 
-**Wall-to-wall carpet: home theatres**
-- Design Lab Vyoma, luxury home theatre: https://www.instagram.com/designlabvyoma/p/Dg2inABR5U-/ (family cinema with stepped seating, concealed lighting, acoustic walls). Borrow: pitch home theatres as a warm family room; carpet running up the steps under low, warm light.
+Text: in the upper-middle third, centred on the dark wall: "ये" in a classic Devanagari serif, ivory, about 7% of the height; under it "MOVIE NIGHTS" in a classic serif, uppercase, wide letter-spacing, ivory, about 2.2% of the height. Nothing else. (Added by Claude if ChatGPT can't spell the Devanagari cleanly.)
 
-**Carpet tiles: offices**
-- Interface, two tile designs in a corridor: https://www.instagram.com/interface/p/Dguoy8EF5-c/ Borrow: two of our tile shades laid together to mark a walkway or zone.
-- Interface, collection in a real office carousel: https://www.instagram.com/interface/p/DgpfKs9F7Yp/ Borrow: whole office, then mid-shots, then a tile close-up; product name in the caption, not on the image.
-- Interface, festive made from the product (reel): https://www.instagram.com/interface/reel/Dg7gwu6s6aF/ Borrow: festive symbols built from our own materials.
-- Mohawk Group, material still life: https://www.instagram.com/mohawkgroup/p/DgxmHj8F6WC/ (wool yarn cones on a striped grey carpet tile). Borrow: raw material on the finished product, in soft light.
-- Shaw Contract, material board: https://www.instagram.com/shawcontract/p/DgyEkEzmCGH/ (samples on a dark blue backdrop, then a light board). Borrow: two boards, one dark and one light.
+### JF-1223-S2 · Story · Fri 25 Dec · Changed: 21 Dec
+**ये Christmas mornings**
 
-**Wood and Indian projects**
-- Square Foot India, project case study: https://www.instagram.com/squarefootindia/p/DgxX1hrCCRi/ (Taj Hampi rooms; slide 1 titled with the venue). Borrow: "Jaipur Flooring at [venue]" posts (needs owner photos).
-- Square Foot India, expert answers (reel): https://www.instagram.com/squarefootindia/reel/DgPTwkZCeM6/ Reel idea for the owner.
-- Square Foot India, pattern laid by hand (reel): https://www.instagram.com/squarefootindia/reel/DgFi5jjmH40/ Reel idea for the owner.
+From your DM of Sun 20 Dec, 2:40 PM (same emotional "ये …" idea, second in the series).
 
-**Rugs**
-- Cocoon Fine Rugs, design-show booth: https://www.instagram.com/cocoonfinerugs/p/Dg7asawDdMr/ Borrow: calm "thank you" wrap-ups after shows; rugs styled in a room (needs owner photos).
+Product: Hego Express 7203 Natural Oak laminate, with a bound rug in the real royaltapis.in design Ivory Medallion.
 
-**Artificial grass**
-- Easigrass, seasonal lawn post: https://www.instagram.com/easigrass/p/Dg8DbrRHbwU/ Borrow: before Holi and summer, a calm terrace or lawn shot with a "plan it now" message.
+Christmas morning in a calm Jaipur living room: soft early sun across a Natural Oak plank floor and an Ivory Medallion rug (ivory field, classic medallion). Calm and simple: a small real tree with a few warm lights at the frame's edge, two wrapped gifts on the rug, the corner of a linen sofa. Plain pale wall above. No people.
 
-**Jaipur architects and photographers**
-- Studio BluOra (Jaipur interior photographer): https://www.instagram.com/studiobluora/ Borrow: collaboration posts with the architect's photographer.
-- AVAI Studio, Textured Neutral Residence: https://www.instagram.com/_space.yellow_/reel/DdLaGx_MQwb/ Borrow: layered neutrals with one colour accent, Jaipur's current high-end look.
+Text: in the upper-middle third, centred on the pale wall: "ये" in a classic Devanagari serif, deep brown-charcoal, about 7% of the height; under it "CHRISTMAS MORNINGS" in a classic serif, uppercase, wide letter-spacing, same colour, about 2.2% of the height. Nothing else.
+
+### JF-1223-S3 · Story · Sat 26 Dec · Changed: 21 Dec
+**Every tile, thought through**
+
+From your DM of Sun 20 Dec, 4:02 PM: "Something like this but a male version of that, also related to flooring." (radwa.shaaban.interiors, a chalk-line sketch of a designer drawn over real site photos, with handwritten notes.) This story breaks the standing "no line drawings, no people, no handwriting" rules on purpose, because the DM asks for exactly this look.
+
+Product: Hego Nexus 4575 Carbon Grey carpet tiles, half laid.
+
+A real photo of an office under fit-out in soft daylight: bare cement on one side, Nexus Carbon Grey 50 × 50 cm tiles half laid on the other, a stack of boxed tiles, a trowel and a chalk line. Over the photo, a thin white chalk-line drawing (outline only, like a sketch on glass) of a man in a shirt and trousers kneeling to set a tile, a tape measure at his side; no face details. Calm and simple.
+
+Text: in the upper-middle third, left-aligned on the plain wall, in thin white handwriting to match the sketch: "Every tile, thought through." about 3% of the height. Nothing else.
 
 ---
 
-## Coming up: ideas only, not final. Don't make anything from this list.
+## Trends, reference posts and coming up
 
-- 25 Dec: Christmas, a wood-floor living room lit by lamps and candles, with a real tree.
-- Late Dec: year-end look back at our best projects (needs owner photos).
-- 1 Jan: New Year, morning light across a calm floor.
-- Dec – Feb: wedding season, banquet halls and overnight installs.
-- 14–15 Jan: Lohri, Makar Sankranti, Pongal: firelight, kites, terrace sunlight.
-- 26 Jan: Republic Day, made-in-India craft (binding, rolls, the team). Respectful, no flags on floors.
-- 11 Feb: Vasant Panchami, spring yellow in the styling against neutral floors.
-- c. 10 Mar: Eid, a dining room set for family, on a large rug.
-- 22 Mar: Holi, colour in the styling only. Tip: stain-resistant floors and carpet tiles.
+See the JFSM Dashboard, Research tab (https://claude.ai/artifact/VECvcK7Wi25Y3H9hUbwJhc). Top trend this week: before and after in one frame (tablet, scroll-to-reveal, sketch over site). Typography: one big Devanagari word over small wide-spaced serif caps; one thin white sans cue line on reveal posts; material brands still photo-only.
